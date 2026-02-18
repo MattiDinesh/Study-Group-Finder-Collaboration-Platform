@@ -1,10 +1,10 @@
 import React from "react";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 
-import Login from "./login";
-import Register from "./register";
-import Dashboard from "./dashboard";
-import Profile from "./Profile";
+import Login from "./components/login";
+import Register from "./components/register";
+import Dashboard from "./components/dashboard";
+import Profile from "./components/profile";
 
 function App() {
   return (
